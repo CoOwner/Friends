@@ -1,4 +1,4 @@
-package com.solexgames.friends.model;
+package net.orbitgames.friends.model;
 
 import lombok.Getter;
 

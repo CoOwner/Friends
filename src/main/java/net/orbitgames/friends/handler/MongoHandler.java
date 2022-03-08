@@ -1,4 +1,4 @@
-package com.solexgames.friends.handler;
+package net.orbitgames.friends.handler;
 
 import com.mongodb.MongoClient;
 import com.mongodb.client.MongoCollection;

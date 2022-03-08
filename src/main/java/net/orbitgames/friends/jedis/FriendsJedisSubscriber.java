@@ -1,13 +1,13 @@
-package com.solexgames.friends.jedis;
+package net.orbitgames.friends.jedis;
 
-import com.solexgames.friends.FriendsSpigotPlugin;
-import com.solexgames.friends.FriendsSpigotConstants;
+import net.orbitgames.friends.FriendsSpigotPlugin;
+import net.orbitgames.friends.FriendsSpigotConstants;
 import me.bunni.libs.commons.redis.annotation.Subscription;
 import me.bunni.libs.commons.redis.handler.JedisHandler;
 import me.bunni.libs.commons.redis.json.JsonAppender;
 import org.bukkit.Bukkit;
 import org.bukkit.entity.Player;
-import rip.mine.pivot.util.CC;
+import net.orbitgames.pivot.util.CC;
 
 import java.util.function.Consumer;
 

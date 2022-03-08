@@ -1,4 +1,4 @@
-package com.solexgames.friends.util;
+package net.orbitgames.friends.util;
 
 import lombok.Getter;
 import net.md_5.bungee.api.chat.ClickEvent;

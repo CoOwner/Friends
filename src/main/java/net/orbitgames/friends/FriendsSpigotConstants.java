@@ -1,4 +1,4 @@
-package com.solexgames.friends;
+package net.orbitgames.friends;
 
 import lombok.experimental.UtilityClass;
 import org.bukkit.ChatColor;

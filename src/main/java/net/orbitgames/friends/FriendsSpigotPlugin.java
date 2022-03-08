@@ -1,14 +1,14 @@
-package com.solexgames.friends;
+package net.orbitgames.friends;
 
-import com.solexgames.friends.command.ToggleFriendInvitationsCommand;
+import net.orbitgames.friends.command.ToggleFriendInvitationsCommand;
 import me.bunni.lib.acf.InvalidCommandArgument;
 import me.bunni.lib.acf.PaperCommandManager;
-import com.solexgames.friends.command.FriendsCommand;
-import com.solexgames.friends.handler.MongoHandler;
-import com.solexgames.friends.handler.RequestHandler;
-import com.solexgames.friends.jedis.FriendsJedisSubscriber;
-import com.solexgames.friends.listener.PlayerListener;
-import com.solexgames.friends.model.FriendPlayer;
+import net.orbitgames.friends.command.FriendsCommand;
+import net.orbitgames.friends.handler.MongoHandler;
+import net.orbitgames.friends.handler.RequestHandler;
+import net.orbitgames.friends.jedis.FriendsJedisSubscriber;
+import net.orbitgames.friends.listener.PlayerListener;
+import net.orbitgames.friends.model.FriendPlayer;
 import me.bunni.libs.commons.game.PlayerCache;
 import me.bunni.libs.commons.game.impl.BasicPlayerCache;
 import me.bunni.libs.commons.model.CommonsPlugin;

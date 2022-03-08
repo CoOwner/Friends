@@ -1,6 +1,6 @@
-package com.solexgames.friends.model;
+package net.orbitgames.friends.model;
 
-import com.solexgames.friends.FriendsSpigotConstants;
+import net.orbitgames.friends.FriendsSpigotConstants;
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
 

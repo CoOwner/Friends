@@ -1,19 +1,19 @@
-package com.solexgames.friends.handler;
+package net.orbitgames.friends.handler;
 
 import com.cryptomorin.xseries.XSound;
-import com.solexgames.friends.FriendsSpigotPlugin;
-import com.solexgames.friends.FriendsSpigotConstants;
-import com.solexgames.friends.model.Friend;
-import com.solexgames.friends.model.FriendPlayer;
-import com.solexgames.friends.model.FriendRequest;
-import com.solexgames.friends.task.RequestExpireTask;
-import com.solexgames.friends.util.Clickable;
+import net.orbitgames.friends.FriendsSpigotPlugin;
+import net.orbitgames.friends.FriendsSpigotConstants;
+import net.orbitgames.friends.model.Friend;
+import net.orbitgames.friends.model.FriendPlayer;
+import net.orbitgames.friends.model.FriendRequest;
+import net.orbitgames.friends.task.RequestExpireTask;
+import net.orbitgames.friends.util.Clickable;
 import lombok.Getter;
 import net.md_5.bungee.api.chat.ClickEvent;
 import org.bukkit.Bukkit;
 import org.bukkit.ChatColor;
 import org.bukkit.entity.Player;
-import rip.mine.pivot.util.CC;
+import net.orbitgames.pivot.util.CC;
 
 import java.util.Arrays;
 import java.util.Date;

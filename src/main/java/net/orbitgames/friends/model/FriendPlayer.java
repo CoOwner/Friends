@@ -1,9 +1,9 @@
-package com.solexgames.friends.model;
+package net.orbitgames.friends.model;
 
 import com.mongodb.client.model.Filters;
 import com.mongodb.client.model.ReplaceOptions;
-import com.solexgames.friends.FriendsSpigotPlugin;
-import com.solexgames.friends.factory.GsonFactory;
+import net.orbitgames.friends.FriendsSpigotPlugin;
+import net.orbitgames.friends.factory.GsonFactory;
 import lombok.Getter;
 import lombok.Setter;
 import org.bson.Document;

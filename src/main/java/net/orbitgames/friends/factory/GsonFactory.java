@@ -1,4 +1,4 @@
-package com.solexgames.friends.factory;
+package net.orbitgames.friends.factory;
 
 import com.google.gson.*;
 import com.google.gson.annotations.Expose;

@@ -1,13 +1,13 @@
-package com.solexgames.bungee;
+package net.orbitgames.bungee;
 
 import com.google.gson.Gson;
 import com.google.gson.GsonBuilder;
-import rip.mine.bungeecore.Bungee;
-import rip.mine.bungeecore.backend.redisshit.JedisBuilder;
-import rip.mine.bungeecore.backend.redisshit.JedisManager;
-import rip.mine.bungeecore.backend.redisshit.JedisSettings;
-import rip.mine.bungeecore.backend.redisshit.json.JsonAppender;
-import rip.mine.bungeecore.backend.redisshit.packet.JedisAction;
+import net.orbitgames.pivotcord.Bungee;
+import net.orbitgames.pivotcord.backend.redisshit.JedisBuilder;
+import net.orbitgames.pivotcord.backend.redisshit.JedisManager;
+import net.orbitgames.pivotcord.backend.redisshit.JedisSettings;
+import net.orbitgames.pivotcord.backend.redisshit.json.JsonAppender;
+import net.orbitgames.pivotcord.backend.redisshit.packet.JedisAction;
 import net.md_5.bungee.api.ProxyServer;
 import net.md_5.bungee.api.event.ServerConnectEvent;
 import net.md_5.bungee.api.event.ServerDisconnectEvent;

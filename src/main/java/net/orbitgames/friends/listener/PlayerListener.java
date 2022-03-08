@@ -1,7 +1,7 @@
-package com.solexgames.friends.listener;
+package net.orbitgames.friends.listener;
 
-import com.solexgames.friends.FriendsSpigotPlugin;
-import com.solexgames.friends.model.FriendPlayer;
+import net.orbitgames.friends.FriendsSpigotPlugin;
+import net.orbitgames.friends.model.FriendPlayer;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.Listener;
 import org.bukkit.event.player.AsyncPlayerPreLoginEvent;

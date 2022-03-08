@@ -1,11 +1,11 @@
-package com.solexgames.friends.model;
+package net.orbitgames.friends.model;
 
 import lombok.Getter;
 import lombok.RequiredArgsConstructor;
 import org.bukkit.ChatColor;
 import org.bukkit.entity.Player;
-import rip.mine.pivot.player.PlayerData;
-import rip.mine.pivot.util.CC;
+import net.orbitgames.pivot.player.PlayerData;
+import net.orbitgames.pivot.util.CC;
 
 import java.util.Date;
 import java.util.UUID;
@@ -23,6 +23,7 @@ public class Friend {
     private final String username;
 
     private final Date additionDate;
+
 
     public boolean isOnline(Player player) {
         return player.isOnline();

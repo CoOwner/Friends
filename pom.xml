@@ -126,10 +126,10 @@
             <artifactId>pivot-spigot</artifactId>
             <version>LATEST</version>
             <scope>system</scope>
-            <systemPath>${basedir}/lib/PivotSpigot-BUILD-9e47c9d.jar</systemPath>
+            <systemPath>${basedir}/lib/PivotSpigot-BUILD-055da75.jar</systemPath>
         </dependency>
         <dependency>
-            <groupId>com.solexgames.fac</groupId>
+            <groupId>net.orbitgames.fac</groupId>
             <artifactId>factory-bukkit</artifactId>
             <version>LATEST</version>
             <scope>system</scope>
@@ -137,10 +137,10 @@
         </dependency>
         <dependency>
             <groupId>rip.mine.bungee</groupId>
-            <artifactId>xenon-bungee</artifactId>
+            <artifactId>pviot-bungee</artifactId>
             <version>LATEST</version>
             <scope>system</scope>
-            <systemPath>${basedir}/lib/PivotBungee-BUILD-9e47c9d.jar</systemPath>
+            <systemPath>${basedir}/lib/PivotBungee-BUILD-055da75.jar</systemPath>
         </dependency>
         <dependency>
             <groupId>net.md-5</groupId>

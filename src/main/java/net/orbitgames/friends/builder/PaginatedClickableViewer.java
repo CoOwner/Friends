@@ -1,12 +1,11 @@
-package com.solexgames.friends.builder;
+package net.orbitgames.friends.builder;
 
 import com.google.common.base.Preconditions;
 
-import com.solexgames.friends.util.Clickable;
+import net.orbitgames.friends.util.Clickable;
 import org.bukkit.ChatColor;
-import org.bukkit.command.CommandSender;
 import org.bukkit.entity.Player;
-import rip.mine.pivot.util.CC;
+import net.orbitgames.pivot.util.CC;
 
 import java.util.List;
 

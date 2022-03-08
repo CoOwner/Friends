@@ -1,8 +1,8 @@
-package com.solexgames.friends.task;
+package net.orbitgames.friends.task;
 
-import com.solexgames.friends.FriendsSpigotPlugin;
-import com.solexgames.friends.handler.RequestHandler;
-import com.solexgames.friends.model.FriendRequest;
+import net.orbitgames.friends.FriendsSpigotPlugin;
+import net.orbitgames.friends.handler.RequestHandler;
+import net.orbitgames.friends.model.FriendRequest;
 import lombok.NoArgsConstructor;
 import org.bukkit.scheduler.BukkitRunnable;
 

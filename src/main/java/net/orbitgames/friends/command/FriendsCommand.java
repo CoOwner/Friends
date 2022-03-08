@@ -1,12 +1,12 @@
-package com.solexgames.friends.command;
+package net.orbitgames.friends.command;
 
-import com.solexgames.friends.FriendsSpigotPlugin;
-import com.solexgames.friends.builder.PaginatedClickableViewer;
-import com.solexgames.friends.handler.RequestHandler;
-import com.solexgames.friends.model.Friend;
-import com.solexgames.friends.model.FriendPlayer;
-import com.solexgames.friends.model.FriendRequest;
-import com.solexgames.friends.util.Clickable;
+import net.orbitgames.friends.FriendsSpigotPlugin;
+import net.orbitgames.friends.builder.PaginatedClickableViewer;
+import net.orbitgames.friends.handler.RequestHandler;
+import net.orbitgames.friends.model.Friend;
+import net.orbitgames.friends.model.FriendPlayer;
+import net.orbitgames.friends.model.FriendRequest;
+import net.orbitgames.friends.util.Clickable;
 import me.bunni.lib.acf.BaseCommand;
 import me.bunni.lib.acf.CommandHelp;
 import me.bunni.lib.acf.ConditionFailedException;
@@ -16,7 +16,7 @@ import org.apache.commons.lang.StringUtils;
 import org.bukkit.Bukkit;
 import org.bukkit.ChatColor;
 import org.bukkit.entity.Player;
-import rip.mine.pivot.util.CC;
+import net.orbitgames.pivot.util.CC;
 
 import java.text.SimpleDateFormat;
 import java.util.ArrayList;

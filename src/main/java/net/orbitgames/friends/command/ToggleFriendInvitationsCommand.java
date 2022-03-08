@@ -1,11 +1,11 @@
-package com.solexgames.friends.command;
+package net.orbitgames.friends.command;
 
 import me.bunni.lib.acf.BaseCommand;
 import me.bunni.lib.acf.ConditionFailedException;
 import me.bunni.lib.acf.annotation.CommandAlias;
 import me.bunni.lib.acf.annotation.Default;
-import com.solexgames.friends.FriendsSpigotPlugin;
-import com.solexgames.friends.model.FriendPlayer;
+import net.orbitgames.friends.FriendsSpigotPlugin;
+import net.orbitgames.friends.model.FriendPlayer;
 import org.bukkit.ChatColor;
 import org.bukkit.entity.Player;
 
